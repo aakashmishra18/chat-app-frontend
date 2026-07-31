@@ -35,7 +35,7 @@ function App() {
       setRoom(event.target.value)
      }}
      ></input>
-     <button onClick={joinRoom}>Join a Room</button>
+     <button onClick={joinRoom}>Join Room</button>
 
     </div>
     )
